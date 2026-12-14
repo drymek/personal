@@ -49,7 +49,4 @@ article p { margin: 0 0 .25rem; }
 .meta { font-size: .85rem; color: var(--muted); }
 code { font-size: .9em; }
 
-ul.compact { list-style: none; padding: 0; margin: 0; }
-ul.compact li { padding: .5rem 0; border-top: 1px solid var(--line); }
-
 footer { margin-top: 4rem; font-size: .85rem; color: var(--muted); }
