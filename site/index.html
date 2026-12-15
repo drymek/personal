@@ -1,53 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Marcin Dryka</title>
-  <meta name="description" content="Marcin Dryka — software developer from Gliwice. Open-source projects: Android apps, Bluetooth treadmill control, GoLand BDD tooling, a Polish keyboard.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcin Dryka · Side projects</title>
+<meta name="description" content="Four open-source fixes from Marcin Dryka’s workbench in Gliwice. Take control of your treadmill, tame your phone, run Go scenarios and dictate in Polish.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <h1>Marcin Dryka</h1>
-      <p class="lead">Software developer from Gliwice, Poland. I build small, focused tools — mostly Go, Kotlin and whatever the problem needs.</p>
-      <nav>
-        <a href="https://github.com/drymek">GitHub</a>
-      </nav>
-    </header>
-
-    <section>
-      <h2>Projects</h2>
-
-      <article>
-        <h3><a href="https://treadmill.dryka.pl/">treadmill</a></h3>
-        <p>Open-source control of RZ_TreadMil Bluetooth LE treadmills: a reverse-engineered protocol spec, Go and Kotlin libraries with simulators, a terminal console and an Android app.</p>
-        <p class="meta"><a href="https://treadmill.dryka.pl/">website</a> · <a href="https://github.com/drymek/treadmill">source</a> · Kotlin · Go</p>
-      </article>
-
-      <article>
-        <h3><a href="https://minimal.dryka.pl/">minimal</a></h3>
-        <p>A black-and-white Android launcher — monochrome icons, music controls, usage stats, a brake for distracting apps. No internet.</p>
-        <p class="meta"><a href="https://minimal.dryka.pl/">website</a> · <a href="https://github.com/drymek/minimal">source</a> · Kotlin · Android</p>
-      </article>
-
-      <article>
-        <h3><a href="https://godogland.dryka.pl/">GoDogLand BDD Runner</a></h3>
-        <p>A GoLand plugin for Godog and Cucumber: run, debug and navigate BDD scenarios straight from <code>.feature</code> files, jump to Go step definitions and see the latest status.</p>
-        <p class="meta"><a href="https://godogland.dryka.pl/">website</a> · <a href="https://plugins.jetbrains.com/plugin/31672-godogland-bdd-runner">JetBrains Marketplace</a> · <a href="https://github.com/drymek/go-dog-land">source</a> · Java</p>
-      </article>
-
-      <article>
-        <h3><a href="https://klawiatura.dryka.pl/">FUTO-PL</a></h3>
-        <p>FUTO Keyboard tuned for Polish: on-device dictation with NVIDIA Parakeet v3, which makes fewer than half the word errors of the stock Whisper model, and a new Polish dictionary with next-word predictions built from SJP and real text.</p>
-        <p class="meta"><a href="https://klawiatura.dryka.pl/">website</a> · <a href="https://github.com/drymek/android-keyboard/tree/futo-pl">source</a> · Kotlin · C++ · Android</p>
-      </article>
-    </section>
-
-    <footer>
-      <p>Gliwice, Poland · <a href="https://github.com/drymek">github.com/drymek</a></p>
-    </footer>
-  </main>
-</body>
-</html>
+<header><a class="brand" href="./"><b aria-hidden="true">md.</b> Marcin Dryka</a><nav aria-label="Main"><a href="#projects">Projects</a><a href="https://github.com/drymek">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="byline">Independent developer · Gliwice, Poland</p><h1>That bugged me.<br>So I <em>built this.</em></h1>
+<p class="intro">Hi, I’m Marcin. Some people take a walk to clear their head. I took one and ended up reverse-engineering the treadmill.</p>
+<a class="button" href="#projects">Explore my projects <span>↓</span></a></div>
+<div class="desk" aria-hidden="true"><div class="keys"><i>esc</i><i>ą</i><i>&gt;_</i><i>↵</i></div></div>
+</section>
+<section id="projects"><h2>Off the workbench<span>.</span></h2>
+<div class="cards">
+<article><div class="art treadmill" aria-hidden="true"><div class="console"><small>BLUETOOTH LE</small><strong>5.0 <sup>km/h</sup></strong><div class="track"></div></div></div>
+<div class="copy"><p class="type">treadmill / Bluetooth tools</p><h3>Walk at your own commands.</h3><p>Set the pace of an RZ_TreadMil from Android or the terminal. Building your own controller? The protocol, libraries and simulators are yours to play with.</p><div class="links"><a href="https://treadmill.dryka.pl/">Meet the toolkit ↗</a><a href="https://github.com/drymek/treadmill">Source</a></div></div></article>
+<article><div class="art minimal"><img src="brake.png" alt="The minimal launcher’s pause screen for distracting apps"></div>
+<div class="copy"><p class="type">minimal / Android launcher</p><h3>Give your thumb a day off.</h3><p>Opened your phone for the time and lost twenty minutes? A monochrome home screen puts music within reach and a speed bump in front of distracting apps. Works offline.</p><div class="links"><a href="https://minimal.dryka.pl/">Try minimal ↗</a><a href="https://github.com/drymek/minimal">Source</a></div></div></article>
+<article><div class="art dog"><img src="godog.png" alt="GoDogLand mascot" loading="lazy"></div>
+<div class="copy"><p class="type">GoDogLand / GoLand plugin</p><h3>Fetch the failing step.</h3><p>Run a Godog scenario right from its .feature file, jump to the Go step behind it and debug without losing your place.</p><div class="links"><a href="https://plugins.jetbrains.com/plugin/31672-godogland-bdd-runner">Get the plugin ↗</a><a href="https://godogland.dryka.pl/">Tour</a><a href="https://github.com/drymek/go-dog-land">Source</a></div></div></article>
+<article><div class="art polish" aria-hidden="true"><div><i>ą</i><i>ę</i><i>ż</i></div></div>
+<div class="copy"><p class="type">FUTO-PL / Android keyboard</p><h3>Say “żółć”. It gets it.</h3><p>Dictate in Polish with Parakeet running on your phone. Prefer typing? A Polish dictionary built from real text helps predict the next word, ogonki included.</p><div class="links"><a href="https://klawiatura.dryka.pl/">Explore FUTO-PL ↗</a><a href="https://github.com/drymek/android-keyboard/tree/futo-pl">Source</a></div></div></article>
+</div></section></main>
+<footer>Marcin Dryka · Gliwice <a href="https://github.com/drymek">github.com/drymek ↗</a></footer>
+</body></html>
