@@ -51,6 +51,8 @@ article { border: 1px solid var(--rule); border-radius: 5px; overflow: hidden; b
 .console strong { display: block; font: bold 56px/1.1 monospace }
 .console sup { font-size: 15px }
 .track { height: 6px; background: repeating-linear-gradient(90deg,#d4ff90 0 5px,transparent 5px 8px) }
+.oclock { display: block; background: #d3e2ef }
+.oclock img { width: 100%; height: 100%; object-fit: cover }
 .minimal { background: #cdb8ed }
 .minimal img { width: 150px; border: 5px solid #29282c; border-radius: 19px; align-self: start; transform: rotate(7deg); margin-top: 20px }
 .dog { background: #a8d7e4 }
@@ -66,6 +68,7 @@ h3 { font-size: clamp(29px,3vw,42px) }
 footer { border-top: 1px solid var(--rule); border-bottom: 0; font-size: .9rem }
 @media (max-width: 700px) {
   .hero, .cards { grid-template-columns: 1fr }
+  .oclock { min-height: 30vw }
   .hero { gap: 26px }
   .desk { min-height: 180px }
   nav { gap: .8rem }
